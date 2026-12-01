@@ -1,1 +1,21 @@
 
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080b18;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    padding-top: 40px;
+    color: #e65cff;
+    letter-spacing: 4px;
+}
+

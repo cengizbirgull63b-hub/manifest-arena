@@ -64,3 +64,114 @@ body {
     letter-spacing: 3px;
     box-shadow: 0 0 25px #c52cff;
 }
+
+/* LUXURY FASHION CITY */
+
+.city-screen {
+    width: 100%;
+    min-height: 100vh;
+    padding: 25px 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    background:
+        radial-gradient(circle at 50% 55%, #51206f 0%, transparent 45%),
+        linear-gradient(180deg, #080611, #160b2b);
+}
+
+.city-title {
+    text-align: center;
+    z-index: 3;
+}
+
+.city-title h1 {
+    font-size: 23px;
+    letter-spacing: 4px;
+    color: #ffffff;
+    text-shadow: 0 0 15px #e65cff;
+}
+
+.city-title p {
+    margin-top: 12px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #e9b7ff;
+}
+
+.city-world {
+    position: relative;
+    width: 100%;
+    height: 430px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.city-building {
+    position: absolute;
+    bottom: 65px;
+    width: 27%;
+    height: 250px;
+    border: 1px solid #a83dff;
+    background: linear-gradient(180deg, #392052, #100c20);
+    box-shadow: 0 0 25px #8d24c9;
+    display: flex;
+    justify-content: center;
+    padding-top: 25px;
+}
+
+.building-left {
+    left: 2%;
+    transform: skewY(-5deg);
+}
+
+.building-right {
+    right: 2%;
+    transform: skewY(5deg);
+}
+
+.city-building span {
+    color: #ff65df;
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.city-stage {
+    position: absolute;
+    bottom: 65px;
+    width: 52%;
+    height: 180px;
+    border: 2px solid #ed39b9;
+    background: linear-gradient(180deg, #642a8a, #160b2b);
+    box-shadow: 0 0 35px #e65cff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    z-index: 2;
+}
+
+.city-stage h2 {
+    font-size: 17px;
+    letter-spacing: 3px;
+    text-shadow: 0 0 15px #ff65df;
+}
+
+.stage-light {
+    position: absolute;
+    top: -100px;
+    width: 100%;
+    height: 100px;
+    background: linear-gradient(
+        180deg,
+        transparent,
+        #e65cff66
+    );
+}
+
+.city-screen .start-button {
+    margin-bottom: 25px;
+}
+

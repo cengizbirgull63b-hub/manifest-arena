@@ -6,16 +6,61 @@
 }
 
 body {
-    background: #080b18;
+    background: #080611;
     color: white;
     font-family: Arial, sans-serif;
     min-height: 100vh;
+    overflow: hidden;
 }
 
-h1 {
+.game-screen {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    background:
+        radial-gradient(ellipse at 50% 45%, #44205f 0%, transparent 55%),
+        linear-gradient(180deg, #080611, #160b25);
+}
+
+.game-logo {
     text-align: center;
-    padding-top: 40px;
-    color: #e65cff;
-    letter-spacing: 4px;
+    margin-bottom: 65px;
 }
 
+.game-logo h1 {
+    font-size: 48px;
+    letter-spacing: 9px;
+    color: #ffffff;
+    text-shadow: 0 0 15px #e65cff;
+}
+
+.game-logo h2 {
+    font-size: 65px;
+    letter-spacing: 15px;
+    color: #e65cff;
+    text-shadow:
+        0 0 10px #e65cff,
+        0 0 30px #9e42ff;
+}
+
+.game-logo p {
+    margin-top: 20px;
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #d9b7ff;
+}
+
+.start-button {
+    padding: 17px 45px;
+    border: 1px solid #ff65df;
+    border-radius: 8px;
+    background: linear-gradient(90deg, #8d24c9, #ed39b9);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    box-shadow: 0 0 25px #c52cff;
+}
